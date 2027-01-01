@@ -1,5 +1,5 @@
 ---
 title: "Notes"
-layout: "ideas"
+layout: "notes"
 url: "/notes/"
 ---
