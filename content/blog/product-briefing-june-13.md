@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-13
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 Welcome to the first issue of product briefing

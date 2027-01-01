@@ -4,7 +4,6 @@ description: ""
 pubDate: 2022-06-07
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 Today was the day, when there was nothing interesting to watch on OTT platforms and I had a few hours to kill.

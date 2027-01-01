@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-10
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 A few years back, I made a transition to product management from marketing. Of course, when I made the jump I was least prepared and didn't know much other that a few PM courses I took online (they rarely help!). But, I'm now in a better position to comment and compare both the experiences.

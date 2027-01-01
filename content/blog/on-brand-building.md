@@ -3,7 +3,6 @@ title: "On brand building..."
 description: "When we hear the word 'branding', most of us picture billboards, commercials, or merchandise. But is there more to brand than what it meets the eye? Let's explore."
 pubDate: 2025-08-17
 author: "prnsrh"
-category: "SaaS Journal"
 ---
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/408858d5-d7d0-4f85-b9fa-ddc303ccbb92_4608x3456.jpeg)

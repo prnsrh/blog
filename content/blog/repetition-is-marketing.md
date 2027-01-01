@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-12-05
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 *When you think about marketing, what’s the first thing that comes into your mind?*

@@ -4,7 +4,6 @@ description: ""
 pubDate: 2016-10-06
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 It's the time of the year you shop for the next one year. Yes, Diwali is just around the corner!

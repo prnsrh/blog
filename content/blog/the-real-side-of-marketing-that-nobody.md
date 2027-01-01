@@ -3,7 +3,6 @@ title: "The real side of marketing that nobody talks about"
 description: "... on being helpful"
 pubDate: 2025-08-24
 author: "prnsrh"
-category: "SaaS Journal"
 ---
 
 Marketing today has contoured into countless specializations: lead generation, demand generation, funnel management, marketing operations, conversion optimization, attribution modeling, customer journey mapping, performance marketing, search engine optimization, and let's not forget the latest buzz word i.e. generative engine optimization.

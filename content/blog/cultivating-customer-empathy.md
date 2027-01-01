@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-04
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 Cultivating customer empathy is one of the most difficult jobs as a product manager, especially if you are not the user. That is typically the case for a B2B produce managers.
