@@ -22,7 +22,7 @@
 
   <ul id="ideas-list" class="post-list">
     {{ range $posts }}
-      {{ $type := .Params.type | default "essay" }}
+      {{ $type := .Type | default "essay" }}
       <li
         class="post-item"
         data-title="{{ lower .Title }}"

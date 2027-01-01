@@ -1,5 +1,4 @@
 baseURL = "https://prnsrh.github.io/blog/"
-languageCode = "en-us"
 title = "Curious detours"
 
 [markup]
