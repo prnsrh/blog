@@ -11,3 +11,5 @@ resources/_gen/
 # Obsidian & private drafts
 .obsidian/
 drafts/
+Draft/
+Template/
