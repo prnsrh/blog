@@ -10,6 +10,7 @@ const blog = defineCollection({
     updatedDate: z.coerce.date().optional(),
     author: z.string().optional(),
     category: z.string().optional(),
+    type: z.enum(['essay', 'note']).default('essay'),
     tags: z.array(z.string()).default([]),
     draft: z.boolean().default(false),
   }),

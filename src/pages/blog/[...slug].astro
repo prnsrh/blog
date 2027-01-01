@@ -11,29 +11,138 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const categorySlug = post.data.category
   ? post.data.category.toLowerCase().replace(/\s+/g, '-')
   : null;
+
+const allPosts = (await getCollection('blog', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 8);
+
+const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
 ---
 
 <BaseLayout title={post.data.title} description={post.data.description}>
-  <article class="prose">
-    <header style="border-bottom: none; padding: 0; margin-bottom: 2rem;">
-      <p class="post-meta" style="margin: 0 0 0.5rem;">
-        {post.data.pubDate.toISOString().slice(0, 10)}
-        {post.data.category && categorySlug && (
-          <>
-            {' · '}
-            <a href={`${base}/${categorySlug}`} class="category-tag">
-              {post.data.category}
-            </a>
-          </>
-        )}
-      </p>
-      <h1 style="margin: 0;">{post.data.title}</h1>
-    </header>
-    <Content />
-  </article>
+  <div class="post-layout">
+    <aside class="post-sidebar post-sidebar-left" aria-label="More essays">
+      <div class="sidebar-sticky">
+        <p class="sidebar-heading">More essays</p>
+        <ul class="sidebar-list">
+          {allPosts.map((p) => (
+            <li>
+              <a
+                href={`${base}/blog/${p.id}/`}
+                class={p.id === post.id ? 'sidebar-link active' : 'sidebar-link'}
+              >
+                {p.data.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </aside>
+
+    <article class="prose post-article">
+      <header style="border-bottom: none; padding: 0; margin-bottom: 2rem;">
+        <p class="post-meta" style="margin: 0 0 0.5rem;">
+          {post.data.pubDate.toISOString().slice(0, 10)}
+          {post.data.category && categorySlug && (
+            <>
+              {' · '}
+              <a href={`${base}/${categorySlug}`} class="category-tag">
+                {post.data.category}
+              </a>
+            </>
+          )}
+        </p>
+        <h1 style="margin: 0;">{post.data.title}</h1>
+      </header>
+      <Content />
+    </article>
+
+    <aside class="post-sidebar post-sidebar-right" aria-label="On this page">
+      {tocHeadings.length > 0 && (
+        <div class="sidebar-sticky">
+          <p class="sidebar-heading">On this page</p>
+          <ul class="sidebar-list">
+            {tocHeadings.map((h) => (
+              <li class={h.depth === 3 ? 'toc-sub' : ''}>
+                <a href={`#${h.slug}`} class="sidebar-link">
+                  {h.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </aside>
+  </div>
 </BaseLayout>
+
+<style>
+  .post-sidebar {
+    display: none;
+  }
+
+  @media (min-width: 1100px) {
+    .post-layout {
+      display: grid;
+      grid-template-columns: 14rem minmax(0, 44rem) 14rem;
+      gap: 2.5rem;
+      justify-content: center;
+      width: min(77rem, calc(100vw - 2.5rem));
+      margin-left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .post-sidebar {
+      display: block;
+    }
+
+    .sidebar-sticky {
+      position: sticky;
+      top: 2rem;
+    }
+
+    .sidebar-heading {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin: 0 0 0.75rem;
+    }
+
+    .sidebar-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .toc-sub {
+      padding-left: 0.75rem;
+    }
+
+    .sidebar-link {
+      font-size: 0.8125rem;
+      line-height: 1.4;
+      color: var(--text-muted);
+      text-decoration: none;
+      display: block;
+    }
+
+    .sidebar-link:hover,
+    .sidebar-link.active {
+      color: var(--accent);
+    }
+
+    .sidebar-link.active {
+      font-weight: 600;
+    }
+  }
+</style>

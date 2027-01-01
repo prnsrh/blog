@@ -49,8 +49,8 @@ const pathname = Astro.url.pathname;
       <div class="container nav-bar">
         <a href={`${base}/`} class="site-title">Curious detours</a>
         <nav class="nav-links">
-          <a href={`${base}/blog`} class={pathname.startsWith(`${base}/blog`) ? 'active' : ''}>
-            Writing
+          <a href={`${base}/ideas`} class={pathname.startsWith(`${base}/ideas`) ? 'active' : ''}>
+            Ideas
           </a>
           <a href={`${base}/saas-journal`} class={pathname.startsWith(`${base}/saas-journal`) ? 'active' : ''}>
             SaaS Journal
