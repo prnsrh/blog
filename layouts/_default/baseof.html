@@ -32,8 +32,8 @@
       <div class="container nav-bar">
         <a href="{{ "" | relURL }}" class="site-title">{{ .Site.Title }}</a>
         <nav class="nav-links">
-          <a href="{{ "posts/" | relURL }}" class="{{ if eq .RelPermalink ("posts/" | relURL) }}active{{ end }}">
-            Posts
+          <a href="{{ "notes/" | relURL }}" class="{{ if eq .RelPermalink ("notes/" | relURL) }}active{{ end }}">
+            Notes
           </a>
           <a href="{{ "enterprise-ai/" | relURL }}" class="{{ if eq .RelPermalink ("enterprise-ai/" | relURL) }}active{{ end }}">
             Enterprise AI

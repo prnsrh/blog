@@ -14,17 +14,14 @@
 
   {{ if eq (len $posts) 0 }}
     <div class="empty-state">
-      <p style="margin: 0;">No posts in {{ .Title }} yet.</p>
+      <p style="margin: 0;">No notes in {{ .Title }} yet.</p>
     </div>
   {{ else }}
-    <ul class="post-list">
+    <ul class="note-list">
       {{ range $posts.ByDate.Reverse }}
-        <li class="post-item">
-          <span class="post-meta">{{ .Date.Format "2006-01-02" }}</span>
-          <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
-          {{ with .Description }}
-            <p class="post-desc">{{ . }}</p>
-          {{ end }}
+        <li class="note-item">
+          <span class="note-date">{{ .Date.Format "Jan 2006" }}</span>
+          <a href="{{ .RelPermalink }}" class="note-title">{{ .Title }}</a>
         </li>
       {{ end }}
     </ul>

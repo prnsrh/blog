@@ -3,9 +3,9 @@
   {{ $current := .RelPermalink }}
 
   <div class="post-layout">
-    <aside class="post-sidebar post-sidebar-left" aria-label="More essays">
+    <aside class="post-sidebar post-sidebar-left" aria-label="More notes">
       <div class="sidebar-sticky">
-        <p class="sidebar-heading">More essays</p>
+        <p class="sidebar-heading">More notes</p>
         <ul class="sidebar-list">
           {{ range $recent }}
             <li>
@@ -24,7 +24,7 @@
     <article class="prose post-article">
       <header style="border-bottom: none; padding: 0; margin-bottom: 2rem;">
         <p class="post-meta" style="margin: 0 0 0.5rem;">
-          {{ .Date.Format "2006-01-02" }}
+          {{ .Date.Format "Jan 2006" }}
           {{ with .Params.category }}
             {{ $slug := urlize . }}
             · <a href="{{ printf "%s/" $slug | relURL }}" class="category-tag">{{ . }}</a>

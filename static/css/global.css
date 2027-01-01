@@ -397,3 +397,68 @@ blockquote {
     font-weight: 600;
   }
 }
+
+.note-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.25rem 0 0;
+}
+
+.note-item {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.note-item:last-child {
+  border-bottom: none;
+}
+
+.note-date {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  width: 5.5rem;
+}
+
+.note-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.note-title:hover {
+  color: var(--accent);
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+.pagination-link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.pagination-link:hover {
+  color: var(--accent-hover);
+}
+
+.pagination-info {
+  color: var(--text-muted);
+}
+
+.pagination-spacer {
+  min-width: 4.5rem;
+}

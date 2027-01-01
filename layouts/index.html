@@ -1,5 +1,6 @@
 {{ define "main" }}
-  {{ $posts := (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+  {{ $notes := (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+  {{ $paginator := .Paginate $notes 15 }}
 
   <section>
     <p style="font-size: 1.125rem; color: var(--text); margin-top: 0;">
@@ -8,43 +9,30 @@
   </section>
 
   <section style="margin-top: 2.5rem;">
-    <h2>Latest Posts</h2>
-    <ul class="post-list">
-      {{ range first 5 $posts }}
-        <li class="post-item">
-          <span class="post-meta">
-            {{ .Date.Format "2006-01-02" }}{{ with .Params.category }} · {{ . }}{{ end }}
-          </span>
-          <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
-          {{ with .Description }}
-            <p class="post-desc">{{ . }}</p>
-          {{ end }}
+    <h2>Notes</h2>
+    <ul class="note-list">
+      {{ range $paginator.Pages }}
+        <li class="note-item">
+          <span class="note-date">{{ .Date.Format "Jan 2006" }}</span>
+          <a href="{{ .RelPermalink }}" class="note-title">{{ .Title }}</a>
         </li>
       {{ end }}
     </ul>
-  </section>
 
-  <section style="margin-top: 3rem;">
-    <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;">
-      <h2 style="margin-top: 0;">Archives</h2>
-      <a href="{{ "posts/" | relURL }}" style="font-size: 0.875rem;">View all {{ len $posts }} posts →</a>
-    </div>
-    {{ range ($posts.GroupByDate "2006") }}
-      <div style="margin-top: 1.5rem;">
-        <h3 style="font-size: 1rem; color: var(--text-muted); margin-bottom: 0.5rem;">{{ .Key }}</h3>
-        <ul class="post-list" style="margin-top: 0;">
-          {{ range .Pages.ByDate.Reverse }}
-            <li class="post-item" style="flex-direction: row; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.5rem 0;">
-              <a href="{{ .RelPermalink }}" class="post-title" style="font-size: 1rem; font-weight: 500;">
-                {{ .Title }}
-              </a>
-              <span class="post-meta" style="flex-shrink: 0;">
-                {{ .Date.Format "01-02" }}
-              </span>
-            </li>
-          {{ end }}
-        </ul>
-      </div>
+    {{ if gt $paginator.TotalPages 1 }}
+      <nav class="pagination" aria-label="Pagination">
+        {{ if $paginator.HasPrev }}
+          <a href="{{ $paginator.Prev.URL }}" class="pagination-link">← Newer</a>
+        {{ else }}
+          <span class="pagination-spacer"></span>
+        {{ end }}
+        <span class="pagination-info">Page {{ $paginator.PageNumber }} of {{ $paginator.TotalPages }}</span>
+        {{ if $paginator.HasNext }}
+          <a href="{{ $paginator.Next.URL }}" class="pagination-link">Older →</a>
+        {{ else }}
+          <span class="pagination-spacer"></span>
+        {{ end }}
+      </nav>
     {{ end }}
   </section>
 {{ end }}
