@@ -5,3 +5,9 @@ layout: "category"
 category_filter: "Books"
 url: "/books/"
 ---
+
+## Currently Reading
+
+- *Add books you're currently reading here in `content/books.md`*
+
+## Summaries & Notes

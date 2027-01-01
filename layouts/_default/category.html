@@ -6,6 +6,12 @@
     <p class="post-desc" style="margin-bottom: 1.5rem;">{{ . }}</p>
   {{ end }}
 
+  {{ if .Content }}
+    <div class="prose" style="margin-bottom: 2rem;">
+      {{ .Content }}
+    </div>
+  {{ end }}
+
   {{ if eq (len $posts) 0 }}
     <div class="empty-state">
       <p style="margin: 0;">No posts in {{ .Title }} yet.</p>
