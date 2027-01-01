@@ -56,10 +56,6 @@ Success, therefore really is, using what you have been given (talents, health, w
 
 Thanks for reading ***looking within***! If for you if you are also attempting to look for answers within even though it’s lot more convenient to get them outside.
 
-#### Read along:
-
-[velvet noisehow to enter side doorsjobs are search problems…Read more8 months ago · 4304 likes · 150 comments · maja](https://velvetnoise.substack.com/p/how-to-enter-side-doors?utm_source=substack&utm_campaign=post_embed&utm_medium=web)[Escaping FlatlandHow to walk through wallsIn March 1991, Robert Rodriguez, then 22 years old, decided to write and shoot three feature-length home movies to gain experience making full-length films, in case he ever received an offer to direct a real one…Read more9 months ago · 2161 likes · 71 comments · Henrik Karlsson](https://www.henrikkarlsson.xyz/p/hacker-mindset?utm_source=substack&utm_campaign=post_embed&utm_medium=web)[KKHow Will the Miracle Happen Today?When I was in my twenties I would hitchhike to work every day. I’d walk down three blocks to Route 22 in New Jersey, stick out my thumb and wait for a ride to work. Someone always picked me up. I had to punch-in for my job as a packer at a warehouse at 8 o’clock sharp, and I can’t remember ever being late. It never ceased to amaze me even then, that the…Read morea year ago · 764 likes · 45 comments · Kevin Kelly](https://kevinkelly.substack.com/p/how-will-the-miracle-happen-today?utm_source=substack&utm_campaign=post_embed&utm_medium=web)
-
 [On Seeing Through and Unseeing: The Hacker Mindset](https://gwern.net/unseeing)
 
 [Find the Simplest Thing That Works](https://nav.al/simplest)
