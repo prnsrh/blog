@@ -52,6 +52,9 @@ const pathname = Astro.url.pathname;
           <a href={`${base}/blog`} class={pathname.startsWith(`${base}/blog`) ? 'active' : ''}>
             Writing
           </a>
+          <a href={`${base}/saas-journal`} class={pathname.startsWith(`${base}/saas-journal`) ? 'active' : ''}>
+            SaaS Journal
+          </a>
           <a href={`${base}/about`} class={pathname.startsWith(`${base}/about`) ? 'active' : ''}>
             About
           </a>
