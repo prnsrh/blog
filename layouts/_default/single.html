@@ -1,0 +1,49 @@
+{{ define "main" }}
+  {{ $recent := first 8 ((where .Site.RegularPages "Section" "blog").ByDate.Reverse) }}
+  {{ $current := .RelPermalink }}
+
+  <div class="post-layout">
+    <aside class="post-sidebar post-sidebar-left" aria-label="More essays">
+      <div class="sidebar-sticky">
+        <p class="sidebar-heading">More essays</p>
+        <ul class="sidebar-list">
+          {{ range $recent }}
+            <li>
+              <a
+                href="{{ .RelPermalink }}"
+                class="{{ if eq .RelPermalink $current }}sidebar-link active{{ else }}sidebar-link{{ end }}"
+              >
+                {{ .Title }}
+              </a>
+            </li>
+          {{ end }}
+        </ul>
+      </div>
+    </aside>
+
+    <article class="prose post-article">
+      <header style="border-bottom: none; padding: 0; margin-bottom: 2rem;">
+        <p class="post-meta" style="margin: 0 0 0.5rem;">
+          {{ .Date.Format "2006-01-02" }}
+          {{ with .Params.category }}
+            {{ $slug := urlize . }}
+            · <a href="{{ printf "%s/" $slug | relURL }}" class="category-tag">{{ . }}</a>
+          {{ end }}
+        </p>
+        <h1 style="margin: 0;">{{ .Title }}</h1>
+      </header>
+      {{ .Content }}
+    </article>
+
+    <aside class="post-sidebar post-sidebar-right" aria-label="On this page">
+      {{ if gt (len .TableOfContents) 35 }}
+        <div class="sidebar-sticky">
+          <p class="sidebar-heading">On this page</p>
+          <div class="toc-wrapper">
+            {{ .TableOfContents }}
+          </div>
+        </div>
+      {{ end }}
+    </aside>
+  </div>
+{{ end }}

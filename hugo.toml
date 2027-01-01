@@ -1,0 +1,26 @@
+baseURL = "https://prnsrh.github.io/blog/"
+languageCode = "en-us"
+title = "Curious detours"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[outputFormats]
+  [outputFormats.RSS]
+    mediatype = "application/rss+xml"
+    baseName = "rss"
+
+[params]
+  author = "prnsrh"
+  description = "Notes, essays, and occasional rabbit holes on building, thinking, and noticing."
+
+[frontmatter]
+  date = ["pubDate", "date", "publishDate", "lastmod"]

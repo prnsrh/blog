@@ -1,0 +1,94 @@
+{{ define "main" }}
+  {{ $posts := (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
+  <h1>Ideas</h1>
+  <p class="post-desc" style="margin-bottom: 1.5rem;">
+    All {{ len $posts }} essays and notes. Search by title or filter by type.
+  </p>
+
+  <div class="ideas-controls">
+    <input
+      id="ideas-search"
+      type="search"
+      placeholder="Search ideas..."
+      aria-label="Search ideas"
+      class="ideas-search-input"
+    />
+    <div class="ideas-type-filters" role="group" aria-label="Filter by type">
+      <button type="button" class="filter-btn active" data-type="all">All</button>
+      <button type="button" class="filter-btn" data-type="essay">Essay</button>
+      <button type="button" class="filter-btn" data-type="note">Note</button>
+    </div>
+  </div>
+
+  <ul id="ideas-list" class="post-list">
+    {{ range $posts }}
+      {{ $type := .Params.type | default "essay" }}
+      <li
+        class="post-item"
+        data-title="{{ lower .Title }}"
+        data-desc="{{ lower (.Description | default "") }}"
+        data-category="{{ lower (.Params.category | default "") }}"
+        data-type="{{ $type }}"
+      >
+        <span class="post-meta">
+          {{ .Date.Format "2006-01-02" }} · {{ $type }}{{ with .Params.category }} · {{ . }}{{ end }}
+        </span>
+        <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
+        {{ with .Description }}
+          <p class="post-desc">{{ . }}</p>
+        {{ end }}
+      </li>
+    {{ end }}
+  </ul>
+
+  <div id="ideas-empty" class="empty-state" style="display: none;">
+    <p style="margin: 0;">No matching ideas found.</p>
+  </div>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('ideas-search');
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('#ideas-list .post-item');
+      const emptyState = document.getElementById('ideas-empty');
+      let activeType = 'all';
+
+      function applyFilters() {
+        const q = (searchInput?.value || '').trim().toLowerCase();
+        let visible = 0;
+
+        items.forEach((item) => {
+          const title = item.getAttribute('data-title') || '';
+          const desc = item.getAttribute('data-desc') || '';
+          const cat = item.getAttribute('data-category') || '';
+          const type = item.getAttribute('data-type') || 'essay';
+
+          const matchesType = activeType === 'all' || type === activeType;
+          const matchesQuery = !q || title.includes(q) || desc.includes(q) || cat.includes(q);
+
+          if (matchesType && matchesQuery) {
+            item.style.display = '';
+            visible++;
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        if (emptyState) {
+          emptyState.style.display = visible === 0 ? 'block' : 'none';
+        }
+      }
+
+      searchInput?.addEventListener('input', applyFilters);
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeType = btn.getAttribute('data-type') || 'all';
+          applyFilters();
+        });
+      });
+    })();
+  </script>
+{{ end }}

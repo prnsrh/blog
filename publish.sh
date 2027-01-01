@@ -17,12 +17,12 @@ if [[ ! -d "$SOURCE_DIR" ]]; then
 fi
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-DEST_DIR="$SCRIPT_DIR/src/content/blog"
+DEST_DIR="$SCRIPT_DIR/content/blog"
 
 mkdir -p "$DEST_DIR"
 
 # Copy .md and .mdx files from Obsidian folder without deleting existing imported posts
-rsync -av --include="*/" --include="*.md" --include="*.mdx" --exclude="*" "$SOURCE_DIR/" "$DEST_DIR/"
+rsync -av --include="*/" --include="*.md" --exclude="*" "$SOURCE_DIR/" "$DEST_DIR/"
 
 cd "$SCRIPT_DIR"
 
@@ -31,9 +31,9 @@ if [[ -z "$(git status --porcelain)" ]]; then
   exit 0
 fi
 
-npm run build
+hugo --minify
 
-git add src/content/blog/
+git add content/blog/
 git commit -m "Publish notes from Obsidian ($(date +%Y-%m-%d))"
 git push
 

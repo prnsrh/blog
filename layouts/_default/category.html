@@ -1,0 +1,26 @@
+{{ define "main" }}
+  {{ $cat := .Params.category_filter }}
+  {{ $posts := where (where .Site.RegularPages "Section" "blog") "Params.category" $cat }}
+  <h1>{{ .Title }}</h1>
+  {{ with .Description }}
+    <p class="post-desc" style="margin-bottom: 1.5rem;">{{ . }}</p>
+  {{ end }}
+
+  {{ if eq (len $posts) 0 }}
+    <div class="empty-state">
+      <p style="margin: 0;">No posts in {{ .Title }} yet.</p>
+    </div>
+  {{ else }}
+    <ul class="post-list">
+      {{ range $posts.ByDate.Reverse }}
+        <li class="post-item">
+          <span class="post-meta">{{ .Date.Format "2006-01-02" }}</span>
+          <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
+          {{ with .Description }}
+            <p class="post-desc">{{ . }}</p>
+          {{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  {{ end }}
+{{ end }}
