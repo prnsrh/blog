@@ -19,7 +19,7 @@ title = "Curious detours"
 
 [params]
   author = "prnsrh"
-  description = "Notes, essays, and occasional rabbit holes on building, thinking, and noticing."
+  description = "In pursuit of understanding the world around me."
 
 [frontmatter]
   date = ["pubDate", "date", "publishDate", "lastmod"]
