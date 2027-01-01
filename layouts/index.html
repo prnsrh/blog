@@ -1,6 +1,5 @@
 {{ define "main" }}
-  {{ $posts := where .Site.RegularPages "Section" "blog" }}
-  {{ $selected := slice "the-real-side-of-marketing-that-nobody" "on-brand-building" "on-success" "being-misunderstood-part-1-to-listen" "living-intentionally" }}
+  {{ $posts := (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
 
   <section>
     <p style="font-size: 1.125rem; color: var(--text); margin-top: 0;">
@@ -9,20 +8,18 @@
   </section>
 
   <section style="margin-top: 2.5rem;">
-    <h2>Selected Essays</h2>
+    <h2>Latest Posts</h2>
     <ul class="post-list">
-      {{ range $posts.ByDate.Reverse }}
-        {{ if in $selected .File.ContentBaseName }}
-          <li class="post-item">
-            <span class="post-meta">
-              {{ .Date.Format "2006-01-02" }}{{ with .Params.category }} · {{ . }}{{ end }}
-            </span>
-            <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
-            {{ with .Description }}
-              <p class="post-desc">{{ . }}</p>
-            {{ end }}
-          </li>
-        {{ end }}
+      {{ range first 5 $posts }}
+        <li class="post-item">
+          <span class="post-meta">
+            {{ .Date.Format "2006-01-02" }}{{ with .Params.category }} · {{ . }}{{ end }}
+          </span>
+          <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
+          {{ with .Description }}
+            <p class="post-desc">{{ . }}</p>
+          {{ end }}
+        </li>
       {{ end }}
     </ul>
   </section>
