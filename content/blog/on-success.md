@@ -3,7 +3,7 @@ title: "On success"
 description: "Success is getting what you want from life (or any situation)"
 pubDate: 2026-05-31
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 What would it take to live a life where every minute of every day you aren’t constantly chasing to fill the gap because you are falling short of some scale set by society, markets, family, friends, professor, boss,…? 

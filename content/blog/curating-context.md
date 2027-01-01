@@ -3,7 +3,7 @@ title: "Curating context"
 description: ""
 pubDate: 2026-03-01
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 We are shaped by our context more than we realize.

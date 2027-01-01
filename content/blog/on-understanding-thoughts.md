@@ -3,7 +3,7 @@ title: "On understanding thoughts..."
 description: "...and how it led me down a rabbit hole of neuroscience and productivity."
 pubDate: 2026-04-04
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 We spend most of our lives thinking, and yet we have barely met our thoughts.

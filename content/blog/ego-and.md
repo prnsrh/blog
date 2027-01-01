@@ -3,7 +3,7 @@ title: "Ego and ..."
 description: ""
 pubDate: 2026-02-25
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Ego is ‘my way is the **ONLY** way’.

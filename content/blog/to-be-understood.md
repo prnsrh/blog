@@ -3,7 +3,7 @@ title: "To be understood"
 description: "Is when someone articulates your thoughts with more clarity than you could."
 pubDate: 2026-05-29
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 This is the [third part of the series](https://aparnata.substack.com/p/being-misunderstood-part-1-to-listen) that I didn’t plan to write but it sneaked into my thoughts, and was quite persistent. 

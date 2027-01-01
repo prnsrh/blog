@@ -3,7 +3,7 @@ title: "Being misunderstood Part 2 - To speak"
 description: ""
 pubDate: 2026-03-08
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Here is the most uncomfortable truth about speaking:

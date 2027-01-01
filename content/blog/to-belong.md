@@ -3,7 +3,7 @@ title: "To belong"
 description: ""
 pubDate: 2025-12-28
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 To belong somewhere, a city, a home

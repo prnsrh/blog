@@ -3,7 +3,7 @@ title: "Living intentionally"
 description: ""
 pubDate: 2026-01-01
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Intention brings gravity to any moment.

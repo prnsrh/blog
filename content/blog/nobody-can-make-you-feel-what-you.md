@@ -3,7 +3,7 @@ title: "Nobody can make you feel, what you don’t already feel."
 description: "Others or circumstances are merely amplifying or revealing what you already feel."
 pubDate: 2026-08-01
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Let me say it again.
