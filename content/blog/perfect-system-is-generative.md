@@ -3,7 +3,7 @@ title: "Perfect system is generative"
 description: ""
 pubDate: 2026-01-05
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 A perfect system cannot be fabricated.

@@ -4,7 +4,6 @@ description: ""
 pubDate: 2016-09-26
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 I signed up for a [Product Design](https://classroom.udacity.com/courses/ud509) course by [Udacity ](http://www.udacity.com)because I have been fiddling with a couple of ideas and I wasn’t getting anywhere close to choosing one. This course provided me great inputs to take my ideas in the right direction. It is structured well and brings in the expertise of many people such as [Nir Eyal](http://www.nirandfar.com/) — author of “*Hooked: How to Build Habit-Forming Products"*, [Aaron Harris](http://www.aaronkharris.com/) — Partner, [Y-Combinator](http://www.ycombinator.com/), [Kaushik](https://www.linkedin.com/in/kaushikpendurthi) from [Locket](http://getlocket.com/about/),  [Pete Kooman](https://twitter.com/koomen) from [Optimizely](https://www.optimizely.com/), many user design and experience experts from Google such as [Richar Fulcher](https://www.linkedin.com/in/rich-fulcher-a3648a), [Jen (Kozenski) Devins](https://www.linkedin.com/in/jen-kozenski-devins-72a983), [Amir Shevat](https://www.linkedin.com/in/amirshevat) and many more.

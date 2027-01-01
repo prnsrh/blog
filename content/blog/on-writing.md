@@ -3,7 +3,7 @@ title: "On writing"
 description: ""
 pubDate: 2025-12-26
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Let a sentence reveal itself to you in its fullness.

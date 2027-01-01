@@ -3,7 +3,7 @@ title: "Being misunderstood Part 1 - To listen"
 description: ""
 pubDate: 2026-03-07
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Being understood is the most existential problem we have. Because our happiness is defined by one single factor: our relationships.

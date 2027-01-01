@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-07
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 In the[ previous post](https://aparnasnotes.wordpress.com/2021/06/06/user-onboarding-in-enterprise-applications-introduction-1-4/), we talked about evolution of enterprise applications and difference between consumer and enterprise applications.

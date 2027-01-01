@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-09
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 In the previous post we talked about different types of onboarding. In this post, we will put everything that we have learnt so far together and give you a few methods you can use to design a great onboarding journey for your customer. We've also included a few case studies, just to give you a few ideas.

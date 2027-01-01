@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-11-29
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 In this video, Amir discusses about backstabs in Elden Ring.

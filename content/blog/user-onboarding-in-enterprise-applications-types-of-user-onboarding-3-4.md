@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-08
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 As we saw earlier, onboarding depends on the [type of user and the purpose](https://aparnasnotes.wordpress.com/2021/06/07/user-onboarding-in-enterprise-applications-myths-types-of-users-2-4/). It could be for product onboarding or feature onboarding. For example, when something new is introduced in the product, it could either be behavior aspects (UX/UI) or functional aspects (features or significant enhancements).

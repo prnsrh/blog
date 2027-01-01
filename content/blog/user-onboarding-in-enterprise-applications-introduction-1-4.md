@@ -4,7 +4,6 @@ description: ""
 pubDate: 2021-06-06
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 This is a four part series on user onboarding in enterprise applications.

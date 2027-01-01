@@ -3,7 +3,7 @@ title: "What stops us from doing our best work?"
 description: "And what does it take to live a fulfilling life?"
 pubDate: 2025-10-20
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 There is a flower vendor right next to my house. In fact, there are a few of them, all selling the same variety of flowers for the same price. They have all been there for a long time.

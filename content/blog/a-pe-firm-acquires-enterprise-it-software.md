@@ -4,7 +4,6 @@ description: ""
 pubDate: 2022-02-02
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 When we think about acquisitions it's usually:

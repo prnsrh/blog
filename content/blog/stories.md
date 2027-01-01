@@ -3,7 +3,7 @@ title: "Stories"
 description: "Our experiences are shaped by the stories we tell ourselves."
 pubDate: 2026-03-15
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Two people going through the same situation can walk away with two different experiences. 

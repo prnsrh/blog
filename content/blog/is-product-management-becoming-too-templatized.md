@@ -4,7 +4,6 @@ description: ""
 pubDate: 2022-02-03
 author: "prnsrh"
 type: "essay"
-category: "SaaS Journal"
 ---
 
 You know what I'm talking about.

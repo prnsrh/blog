@@ -3,7 +3,7 @@ title: "On liberating anxiety"
 description: ""
 pubDate: 2026-01-03
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 Anxiety is expecting a sequence.

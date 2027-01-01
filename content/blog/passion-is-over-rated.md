@@ -3,7 +3,7 @@ title: "Passion is over rated"
 description: "Instead, focus on doing the simplest things that move you from within"
 pubDate: 2026-06-03
 author: "prnsrh"
-category: "Looking within"
+category: "Introspections"
 ---
 
 The word ‘passion’ enters our dictionary way before experience does. 
