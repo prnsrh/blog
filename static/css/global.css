@@ -56,11 +56,16 @@ header {
   margin-bottom: 2.5rem;
 }
 
+header .container {
+  max-width: 50rem;
+}
+
 .nav-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
 }
 
 .site-title {
@@ -69,6 +74,7 @@ header {
   letter-spacing: -0.02em;
   color: var(--text);
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .site-title:hover {
@@ -78,14 +84,16 @@ header {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
-  font-size: 0.9375rem;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  font-size: 0.9rem;
 }
 
 .nav-links a {
   color: var(--text-muted);
   text-decoration: none;
   transition: color 0.15s ease;
+  white-space: nowrap;
 }
 
 .nav-links a:hover,
