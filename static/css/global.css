@@ -462,3 +462,9 @@ blockquote {
 .pagination-spacer {
   min-width: 4.5rem;
 }
+
+.nav-divider {
+  color: var(--border);
+  user-select: none;
+  font-weight: 300;
+}

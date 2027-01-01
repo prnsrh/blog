@@ -38,11 +38,15 @@
           <a href="{{ "introspections/" | relURL }}" class="{{ if eq .RelPermalink ("introspections/" | relURL) }}active{{ end }}">
             Introspections
           </a>
+          <span class="nav-divider" aria-hidden="true">|</span>
           <a href="{{ "books/" | relURL }}" class="{{ if eq .RelPermalink ("books/" | relURL) }}active{{ end }}">
             Books
           </a>
           <a href="{{ "music/" | relURL }}" class="{{ if eq .RelPermalink ("music/" | relURL) }}active{{ end }}">
             Music
+          </a>
+          <a href="{{ "food/" | relURL }}" class="{{ if eq .RelPermalink ("food/" | relURL) }}active{{ end }}">
+            Food
           </a>
           <a href="{{ "rss.xml" | relURL }}">RSS</a>
           <button
