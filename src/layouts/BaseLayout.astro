@@ -58,6 +58,9 @@ const pathname = Astro.url.pathname;
           <a href={`${base}/looking-within`} class={pathname.startsWith(`${base}/looking-within`) ? 'active' : ''}>
             Looking within
           </a>
+          <a href={`${base}/books`} class={pathname.startsWith(`${base}/books`) ? 'active' : ''}>
+            Books
+          </a>
           <a href={`${base}/rss.xml`}>RSS</a>
           <ThemeToggle />
         </nav>

@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const allPosts = await getCollection(
+  'blog',
+  ({ data }) => !data.draft && data.category === 'Books'
+);
+const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+---
+
+<BaseLayout title="Books" description="Book summaries and notes on Curious detours.">
+  <h1>Books</h1>
+  <p class="post-desc" style="margin-bottom: 1.5rem;">
+    Summaries and key takeaways from books on business, psychology, design, and craft.
+  </p>
+  {posts.length === 0 ? (
+    <div class="empty-state">
+      <p style="margin: 0;">No book summaries yet.</p>
+    </div>
+  ) : (
+    <ul class="post-list">
+      {posts.map((post) => (
+        <li class="post-item">
+          <span class="post-meta">
+            {post.data.pubDate.toISOString().slice(0, 10)}
+          </span>
+          <a href={`${base}/blog/${post.id}/`} class="post-title">
+            {post.data.title}
+          </a>
+          {post.data.description && (
+            <p class="post-desc">{post.data.description}</p>
+          )}
+        </li>
+      ))}
+    </ul>
+  )}
+</BaseLayout>
