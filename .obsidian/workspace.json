@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Draft/yellow.md",
+                "file": "Draft/adfafsad.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "yellow"
+              "title": "adfafsad"
             }
           }
         ]
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Draft/yellow.md",
+                "file": "Draft/adfafsad.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,8 +193,9 @@
   },
   "active": "68ee69cfd8ee2a1c",
   "lastOpenFiles": [
-    "content/blog/to-belong.md",
     "Draft/yellow.md",
+    "Draft/adfafsad.md",
+    "content/blog/to-belong.md",
     "Draft",
     "content/blog/Untitled.md",
     "Template/obsidian-template.md",
