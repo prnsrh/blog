@@ -1,5 +1,5 @@
 baseURL = "https://prnsrh.github.io/blog/"
-title = "Curious detours"
+title = "Shoshin"
 
 [markup]
   [markup.goldmark]
@@ -19,7 +19,7 @@ title = "Curious detours"
 
 [params]
   author = "prnsrh"
-  description = "In pursuit of understanding the world around me."
+  description = "In pursuit of understanding the world, guided by curiosity."
 
 [frontmatter]
   date = ["pubDate", "date", "publishDate", "lastmod"]
