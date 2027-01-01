@@ -59,7 +59,7 @@
               "type": "search",
               "state": {
                 "query": "",
-                "matchingCase": false,
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -191,7 +191,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "68ee69cfd8ee2a1c",
+  "active": "f6f60530af54dcfb",
   "lastOpenFiles": [
     "Draft/yellow.md",
     "Draft/adfafsad.md",
