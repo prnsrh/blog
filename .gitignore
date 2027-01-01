@@ -7,3 +7,7 @@ resources/_gen/
 .DS_Store
 .vscode/
 .idea/
+
+# Obsidian & private drafts
+.obsidian/
+drafts/
