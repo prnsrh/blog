@@ -8,6 +8,8 @@ url: "/books/"
 
 ## Currently Reading
 
-- *Add books you're currently reading here in `content/books.md`*
+##### The Crowd: A Study of the Popular Mind by **Gustave Le Bon**
+Fun fact: Benito Mussolini famously kept a copy of **Gustave Le Bon’s 1895 book, _The Crowd: A Study of the Popular Mind_** (_Psychologie des Foules_), on his desk and bedside table, using it as a practical manual for mass manipulation and Fascist propaganda.
+
 
 ## Summaries & Notes
