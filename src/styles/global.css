@@ -235,3 +235,18 @@ blockquote {
   height: auto;
   border-radius: 6px;
 }
+
+.category-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border);
+  background-color: var(--surface);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.category-tag:hover {
+  border-color: var(--accent);
+}

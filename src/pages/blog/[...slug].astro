@@ -12,6 +12,10 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const categorySlug = post.data.category
+  ? post.data.category.toLowerCase().replace(/\s+/g, '-')
+  : null;
 ---
 
 <BaseLayout title={post.data.title} description={post.data.description}>
@@ -19,6 +23,14 @@ const { Content } = await render(post);
     <header style="border-bottom: none; padding: 0; margin-bottom: 2rem;">
       <p class="post-meta" style="margin: 0 0 0.5rem;">
         {post.data.pubDate.toISOString().slice(0, 10)}
+        {post.data.category && categorySlug && (
+          <>
+            {' · '}
+            <a href={`${base}/${categorySlug}`} class="category-tag">
+              {post.data.category}
+            </a>
+          </>
+        )}
       </p>
       <h1 style="margin: 0;">{post.data.title}</h1>
     </header>
