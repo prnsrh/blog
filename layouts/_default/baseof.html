@@ -32,11 +32,14 @@
       <div class="container nav-bar">
         <a href="{{ "" | relURL }}" class="site-title">{{ .Site.Title }}</a>
         <nav class="nav-links">
-          <a href="{{ "ideas/" | relURL }}" class="{{ if eq .RelPermalink ("ideas/" | relURL) }}active{{ end }}">
-            Ideas
+          <a href="{{ "posts/" | relURL }}" class="{{ if eq .RelPermalink ("posts/" | relURL) }}active{{ end }}">
+            Posts
           </a>
           <a href="{{ "saas-journal/" | relURL }}" class="{{ if eq .RelPermalink ("saas-journal/" | relURL) }}active{{ end }}">
             SaaS Journal
+          </a>
+          <a href="{{ "enterprise-ai/" | relURL }}" class="{{ if eq .RelPermalink ("enterprise-ai/" | relURL) }}active{{ end }}">
+            Enterprise AI
           </a>
           <a href="{{ "looking-within/" | relURL }}" class="{{ if eq .RelPermalink ("looking-within/" | relURL) }}active{{ end }}">
             Looking within

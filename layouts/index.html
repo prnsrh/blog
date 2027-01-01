@@ -27,7 +27,7 @@
   <section style="margin-top: 3rem;">
     <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 1rem;">
       <h2 style="margin-top: 0;">Archives</h2>
-      <a href="{{ "ideas/" | relURL }}" style="font-size: 0.875rem;">View all {{ len $posts }} ideas →</a>
+      <a href="{{ "posts/" | relURL }}" style="font-size: 0.875rem;">View all {{ len $posts }} posts →</a>
     </div>
     {{ range ($posts.GroupByDate "2006") }}
       <div style="margin-top: 1.5rem;">

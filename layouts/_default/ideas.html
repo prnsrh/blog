@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{ $posts := (where .Site.RegularPages "Section" "blog").ByDate.Reverse }}
-  <h1>Ideas</h1>
+  <h1>Posts</h1>
   <p class="post-desc" style="margin-bottom: 1.5rem;">
     All {{ len $posts }} essays and notes. Search by title or filter by type.
   </p>
@@ -9,8 +9,8 @@
     <input
       id="ideas-search"
       type="search"
-      placeholder="Search ideas..."
-      aria-label="Search ideas"
+      placeholder="Search posts..."
+      aria-label="Search posts"
       class="ideas-search-input"
     />
     <div class="ideas-type-filters" role="group" aria-label="Filter by type">
