@@ -8,9 +8,18 @@
     </p>
   </section>
 
-  <section style="margin-top: 2.5rem;">
-    <h2>Notes</h2>
-    <ul class="note-list">
+  <section style="margin-top: 2rem;">
+    <div class="ideas-controls">
+      <input
+        id="notes-search"
+        type="search"
+        placeholder="Search notes..."
+        aria-label="Search notes"
+        class="ideas-search-input"
+      />
+    </div>
+
+    <ul id="notes-list" class="note-list">
       {{ range $paginator.Pages }}
         <li class="note-item">
           <span class="note-date">{{ .Date.Format "Jan 2006" }}</span>
@@ -19,8 +28,14 @@
       {{ end }}
     </ul>
 
+    <ul id="search-results" class="note-list" style="display: none;"></ul>
+
+    <div id="notes-empty" class="empty-state" style="display: none;">
+      <p style="margin: 0;">No matching notes found.</p>
+    </div>
+
     {{ if gt $paginator.TotalPages 1 }}
-      <nav class="pagination" aria-label="Pagination">
+      <nav id="notes-pagination" class="pagination" aria-label="Pagination">
         {{ if $paginator.HasPrev }}
           <a href="{{ $paginator.Prev.URL }}" class="pagination-link">← Newer</a>
         {{ else }}
@@ -35,4 +50,81 @@
       </nav>
     {{ end }}
   </section>
+
+  {{ $searchIndex := slice }}
+  {{ range $notes }}
+    {{ $searchIndex = $searchIndex | append (dict
+      "title" .Title
+      "desc" (.Description | default "")
+      "category" (.Params.category | default "")
+      "date" (.Date.Format "Jan 2006")
+      "url" .RelPermalink
+    ) }}
+  {{ end }}
+  <script id="all-notes-data" type="application/json">{{ $searchIndex | jsonify | safeJS }}</script>
+
+  <script>
+    (function () {
+      const searchInput = document.getElementById('notes-search');
+      const notesList = document.getElementById('notes-list');
+      const searchResults = document.getElementById('search-results');
+      const pagination = document.getElementById('notes-pagination');
+      const emptyState = document.getElementById('notes-empty');
+      const dataEl = document.getElementById('all-notes-data');
+      const allNotes = dataEl ? JSON.parse(dataEl.textContent || '[]') : [];
+
+      function renderResults(matches) {
+        searchResults.innerHTML = '';
+        matches.forEach((note) => {
+          const li = document.createElement('li');
+          li.className = 'note-item';
+
+          const dateSpan = document.createElement('span');
+          dateSpan.className = 'note-date';
+          dateSpan.textContent = note.date;
+
+          const link = document.createElement('a');
+          link.className = 'note-title';
+          link.href = note.url;
+          link.textContent = note.title;
+
+          li.appendChild(dateSpan);
+          li.appendChild(link);
+          searchResults.appendChild(li);
+        });
+      }
+
+      searchInput?.addEventListener('input', () => {
+        const q = searchInput.value.trim().toLowerCase();
+
+        if (!q) {
+          notesList.style.display = '';
+          if (pagination) pagination.style.display = '';
+          searchResults.style.display = 'none';
+          emptyState.style.display = 'none';
+          return;
+        }
+
+        const matches = allNotes.filter((note) => {
+          return (
+            note.title.toLowerCase().includes(q) ||
+            note.desc.toLowerCase().includes(q) ||
+            note.category.toLowerCase().includes(q)
+          );
+        });
+
+        notesList.style.display = 'none';
+        if (pagination) pagination.style.display = 'none';
+
+        if (matches.length === 0) {
+          searchResults.style.display = 'none';
+          emptyState.style.display = 'block';
+        } else {
+          renderResults(matches);
+          searchResults.style.display = '';
+          emptyState.style.display = 'none';
+        }
+      });
+    })();
+  </script>
 {{ end }}
