@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/blog/Untitled.md",
+                "file": "Draft/yellow.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Untitled"
+              "title": "yellow"
             }
           }
         ]
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "content/blog/Untitled.md",
+                "file": "Draft/yellow.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,8 +193,11 @@
   },
   "active": "68ee69cfd8ee2a1c",
   "lastOpenFiles": [
-    "Template/obsidian-template.md",
+    "content/blog/to-belong.md",
+    "Draft/yellow.md",
+    "Draft",
     "content/blog/Untitled.md",
+    "Template/obsidian-template.md",
     "Template",
     "content/blog/whats-gaming-got-to-do-with-product-management.md"
   ]
