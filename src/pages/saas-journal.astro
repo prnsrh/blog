@@ -10,8 +10,11 @@ const allPosts = await getCollection(
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
-<BaseLayout title="SaaS Journal" description="Posts categorized under SaaS Journal.">
+<BaseLayout title="SaaS Journal" description="Notes on building, positioning, and marketing software—from brand as relationship to being genuinely helpful.">
   <h1>SaaS Journal</h1>
+  <p class="post-desc" style="margin-bottom: 1.5rem;">
+    Notes on building, positioning, and marketing software—from brand as relationship to being genuinely helpful.
+  </p>
   {posts.length === 0 ? (
     <div class="empty-state">
       <p style="margin: 0;">No posts in SaaS Journal yet.</p>

@@ -10,8 +10,11 @@ const allPosts = await getCollection(
 const posts = allPosts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
 
-<BaseLayout title="Looking within" description="Posts categorized under Looking within.">
+<BaseLayout title="Looking within" description="Reflections on thought, intention, agency, and what it means to understand ourselves and others.">
   <h1>Looking within</h1>
+  <p class="post-desc" style="margin-bottom: 1.5rem;">
+    Reflections on thought, intention, agency, and what it means to understand ourselves and others.
+  </p>
   {posts.length === 0 ? (
     <div class="empty-state">
       <p style="margin: 0;">No posts in Looking within yet.</p>
